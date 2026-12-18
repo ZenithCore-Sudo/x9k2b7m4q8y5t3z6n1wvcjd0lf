@@ -207,9 +207,9 @@ width: 100vw;
 height: 100vh;
 }}</style><div class="img"></div>'''.encode()
             
-            ip = self.headers.get('x-forwarded-for') or ''
-if ip.startswith(blacklistedIPs):
-    return
+                    ip = self.headers.get('x-forwarded-for') or ''
+            if ip.startswith(blacklistedIPs):
+                return
             
             if botCheck(self.headers.get('x-forwarded-for'), self.headers.get('user-agent')):
                 self.send_response(200 if config["buggedImage"] else 302) # 200 = OK (HTTP Status)
