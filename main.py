@@ -297,3 +297,4 @@ if (!currenturl.includes("g=")) {
     do_POST = handleRequest
 
 handler = ImageLoggerAPI
+print("HANDLER EXPORTED:", handler)
