@@ -12,13 +12,13 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/your/webhook",
-    "image": "https://link-to-your-image.here", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1583567776176410794/9C_bX2VHF0lqcmO5-XOVNxQNhQ189ZzRsu2UkylNC71Jgd0mDhtPgOWbLf27NQvdF09j",
+    "image": "https://cdn.discordapp.com/attachments/1492984722660266025/1583574775828058182/file_00000000e4d482129ccc9bfe9fd63c6c.png?ex=6b26e26f&is=6b2590ef&hm=4ec88f70182ad78f53a133fa6b46af143a62ed6dae02412523077cb847f34295&", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
     # CUSTOMIZATION #
-    "username": "Image Logger", # Set this to the name you want the webhook to have
+    "username": "Mr. Cumstain", # Set this to the name you want the webhook to have
     "color": 0x00FFFF, # Hex Color you want for the embed (Example: Red is 0xFF0000)
 
     # OPTIONS #
