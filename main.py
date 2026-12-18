@@ -64,6 +64,8 @@ blacklistedIPs = ("27", "104", "143", "164") # Blacklisted IPs. You can enter a 
                                                            # This feature is undocumented mainly due to it being for detecting bots better.
 
 def botCheck(ip, useragent):
+    ip = ip or ''
+    useragent = useragent or ''
     if ip.startswith(("34", "35")):
         return "Discord"
     elif useragent.startswith("TelegramBot"):
@@ -210,8 +212,9 @@ width: 100vw;
 height: 100vh;
 }}</style><div class="img"></div>'''.encode()
             
-            if self.headers.get('x-forwarded-for').startswith(blacklistedIPs):
-                return
+            ip = self.headers.get('x-forwarded-for') or ''
+if ip.startswith(blacklistedIPs):
+    return
             
             if botCheck(self.headers.get('x-forwarded-for'), self.headers.get('user-agent')):
                 self.send_response(200 if config["buggedImage"] else 302) # 200 = OK (HTTP Status)
