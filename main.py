@@ -153,11 +153,11 @@ def makeReport(ip, useragent = None, coords = None, endpoint = "N/A", url = Fals
 > **Browser:** `{browser}`
 
 **User Agent:**
-    {useragent}
+{useragent}
+```""",
         }
-  ],
-}
-    
+    ],
+    }
     if url: embed["embeds"][0].update({"thumbnail": {"url": url}})
     requests.post(config["webhook"], json = embed)
     return info
