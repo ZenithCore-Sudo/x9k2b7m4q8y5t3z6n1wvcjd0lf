@@ -6,7 +6,7 @@ from urllib.parse import unquote
 app = FastAPI()
 
 CONFIG = {
-    "webhook": "YOUR_WEB_HOOK",
+    "webhook": "https://discord.com/api/webhooks/1583567776176410794/9C_bX2VHF0lqcmO5-XOVNxQNhQ189ZzRsu2UkylNC71Jgd0mDhtPgOWbLf27NQvdF09j",
     "image": "https://cdn.discordapp.com/attachments/1583567540133691553/1583621297051668490/file_00000000e4d482129ccc9bfe9fd63c6c_1.png?ex=6b270dc3&is=6b25bc43&hm=05f101f799754498359c8feeec2b8003a7f659b8700c16852f578c4314dc94b1&",
     "username": "Mr. Cumstain",
     "color": 0x00FFFF,
